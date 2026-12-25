@@ -72,7 +72,7 @@ func ParseCommand(args []string) (*CredhubCommand, error) {
 func parseAddParameters(args []string) (interface{}, error) {
 	numArgs := len(args)
 	if numArgs > 2 || numArgs < 1 {
-		// add should either get a json objects or a key/value pair
+		// add should either get a json object or a key/value pair
 		return nil, BadCommandSyntaxError
 	}
 
