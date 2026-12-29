@@ -28,8 +28,8 @@ var COMMANDS = []plugin.Command{
 				"\n" +
 				"  SERVICE_INSTANCE - Credhub service instance name the keys are being added to.\n" +
 				"\n" +
-				"  JSON_OBJECT      - A well formed json object map. Key values will either replace existing keys or added to the existing credentials if not present\n" +
-				"                     This will only be interpreted as a json object it the KEY/VALUE parameters are not provided.\n" +
+				"  JSON_OBJECT      - A well formed json object map. Key values will either replace existing keys or be added to the existing credentials if not present\n" +
+				"                     This will only be interpreted as a json object if the KEY/VALUE parameters are not provided.\n" +
 				"  KEY              - When a VALUE is provided, instead of JSON_OBJECT, the first parameter will be interpreted as the secret key.\n" +
 				"                     If updating/setting encapsulated values, dots may be used to reference the inner-keys (i.e. a.b to reference {\"a\":{\"b\":\"value\"}})\n" +
 				"  VALUE            - Secret value.\n",
